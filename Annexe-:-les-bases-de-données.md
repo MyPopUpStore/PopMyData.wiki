@@ -9,7 +9,7 @@ Base de données des commerces ouverts (Banco)| KNIME | Quotidienne | https://ww
 ## Open Data Paris
 Nom | Mode de mise a jour | Périodicité | lien
 ----|---------------------|-------------|-----
-Base de données des commerces ouverts (Banco)| Fixe | - | https://www.data.gouv.fr/fr/datasets/stations-et-gares-de-metro-rer-et-tramway-de-la-region-ile-de-france/
+Base de données des commerces ouverts (Banco)| Fixe | | https://www.data.gouv.fr/fr/datasets/stations-et-gares-de-metro-rer-et-tramway-de-la-region-ile-de-france/
 
 
 
