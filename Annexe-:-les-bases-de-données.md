@@ -10,6 +10,7 @@ id | Nom | Mode de mise a jour | Périodicité | lien
 ## Open Data Paris
 id | Nom | Mode de mise a jour | Périodicité | lien
 ---|-----|---------------------|-------------|-----
+4 | Stations et gares de métro, RER et Tramway de la région Ile de France | API | Inconnu | https://www.data.gouv.fr/fr/datasets/stations-et-gares-de-metro-rer-et-tramway-de-la-region-ile-de-france/
 4 | Accessibilité des arrêts de bus RATP | API | Continue | https://data.ratp.fr/explore/dataset/accessibilite-des-arrets-de-bus-ratp/
 5 | Validations sur le réseau ferré (2eme semestre 2019) | Fixe | | https://data.iledefrance-mobilites.fr/explore/dataset/validations-sur-le-reseau-ferre-profils-horaires-par-jour-type-1er-sem/
 6 | Vélib: Disponibilité temps réel | API | Continue | https://opendata.paris.fr/explore/dataset/velib-disponibilite-en-temps-reel/table/?disjunctive.name&disjunctive.is_installed&disjunctive.is_renting&disjunctive.is_returning&disjunctive.nom_arrondissement_communes
