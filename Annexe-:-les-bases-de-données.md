@@ -13,8 +13,8 @@ id | Nom | Mode de mise a jour | Périodicité | lien
 4 | Validations sur le réseau ferré : Profils horaires par jour type (1er semestre 2020) | Fixe | | https://data.iledefrance-mobilites.fr/explore/dataset/validations-sur-le-reseau-ferre-profils-horaires-par-jour-type-1er-sem/information/
 
 ## Open Data Bordeaux
- | Nom | Mode de mise a jour | Périodicité | lien
--|-----|---------------------|-------------|-----
+id | Nom | Mode de mise a jour | Périodicité | lien
+---|-----|---------------------|-------------|-----
 
 ## Open Data Lille
 id | Nom | Mode de mise a jour | Périodicité | lien
