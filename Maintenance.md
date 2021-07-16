@@ -1,3 +1,3 @@
-[fa=firefox /]
+   [fa=firefox /]
 
-[fa=fa-black-tie /]
+   [fa=fa-black-tie /]
