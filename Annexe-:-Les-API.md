@@ -1,10 +1,10 @@
-### Recherche des coordonnées géographiques par une adresse
+### Recherche des coordonnées géographiques via une adresse
 
 Nom | Lien de l'API 
 ----|--------------
 API Adresse | https://geo.api.gouv.fr/adresse
 
-### Recherche de l'IRIS par les coordonnées géographiques
+### Recherche de l'IRIS via les coordonnées géographiques
 
 Nom | Lien de l'API 
 ----|--------------
