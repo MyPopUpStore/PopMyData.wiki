@@ -6,7 +6,7 @@ Chaque tableau présente :
 - *Actualisation* : Indique si la mise à jour des données se fait 
    - automatiquement via leur **API**
    - manuellement via des ETL prévus dans KNIME (**KNIME**)
-   - ou si la donnée n'est pas actualisée sur le même lien et devrait faire l'objet de rechercher et d'adaptation (**FIXE**).
+   - ou si la donnée n'est pas actualisée sur le même lien et devrait faire l'objet de rechercher et d'adaptation (**FIXE**)
 - *Périodicité* : quelle est la périodicité de mise à jour des données.
 - *Lien* : lien vers la base de donnée open source.
 
