@@ -12,7 +12,7 @@ Chaque tableau présente :
 
 # Les bases de données de l'indice d'attractivité
 
-## Open Data Nationales
+## Open Data Nationale
 id | Nom | Actualisation | Périodicité | Lien
 ---|-----|---------------|-------------|-----
 1 | Base de données des commerces ouverts (Banco)| KNIME | Quotidienne | https://www.data.gouv.fr/fr/datasets/base-nationale-des-commerces-ouverte/
