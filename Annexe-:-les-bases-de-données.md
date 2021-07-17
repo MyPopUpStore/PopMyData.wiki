@@ -3,7 +3,8 @@ Présentation des bases de données Open Data utilisées par l'outil pour calcul
 Chaque tableau présente :
 - *id* : identifiant de la base de donnée,
 - *Nom* : intitulé de la base de donnée,
-- *Actualisation* : Indique si la mise à jour des données se fait automatiquement (**API**), via des ETL prévus dans KNIME (**KNIME**), ou si la donnée n'est pas actualisée sur le même lien et devrait faire l'objet de rechercher et d'adaptation (**FIXE**),
+- *Actualisation* : Indique si la mise à jour des données se fait 
+   - automatiquement (**API**), via des ETL prévus dans KNIME (**KNIME**), ou si la donnée n'est pas actualisée sur le même lien et devrait faire l'objet de rechercher et d'adaptation (**FIXE**),
 - *Périodicité* : quelle est la périodicité de mise à jour des données.
 - *Lien* : lien vers la base de donnée open source.
 
