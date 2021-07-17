@@ -6,19 +6,19 @@ Nom | Lien de l'API
 ----|--------------
 API Adresse | https://geo.api.gouv.fr/adresse
 
-### *PYRIS* : recherche de l'IRIS via les coordonnées géographiques
+#### *PYRIS* : recherche de l'IRIS via les coordonnées géographiques
 
 Nom | Lien de l'API 
 ----|--------------
 PYRIS | https://pyris.datajazz.io
 
-### *PAPPERS* : Recherche des coordonnées d'une société
+#### *PAPPERS* : Recherche des coordonnées d'une société
 
 Nom | Lien de l'API | Clé 
 ----|---------------|----
 Pappers | https://www.pappers.fr/api | 0036e5513cdb2eb3135d2d96f81760dc46452322158e1edd
 
-### *BORDEAUX OPEN DATA* : accès à l'open data de Bordeaux
+#### *BORDEAUX OPEN DATA* : accès à l'open data de Bordeaux
 
 Nom | Lien de l'API | Clé 
 ----|---------------|----
