@@ -16,7 +16,7 @@ Chaque tableau présente :
 id | Nom | Actualisation | Périodicité | Lien
 ---|-----|---------------|-------------|-----
 1 | Base de données des commerces ouverts (Banco)| KNIME | Quotidienne | https://www.data.gouv.fr/fr/datasets/base-nationale-des-commerces-ouverte/
-2 | Base permanente des équipements (BPE) | Fixe | Annuelle | https://www.insee.fr/fr/statistiques/3568650?sommaire=3568656&q=bae+permanente+des+equipements#consulter-sommaire
+2 | Base permanente des équipements (BPE) | KNIME | Annuelle | https://www.insee.fr/fr/statistiques/3568650?sommaire=3568656&q=bae+permanente+des+equipements#consulter-sommaire
 3 | Base nationale des lieux de stationnement | Fixe | Annuelle | https://transport.data.gouv.fr/datasets/base-nationale-des-lieux-de-stationnement
 4 | Activité des résidents en 2017 | Fixe | Inconnue | https://www.insee.fr/fr/statistiques/4799323#consulter
 5 | Revenus, pauvreté et niveau de vie en 2018 | Fixe | Inconnue | https://www.insee.fr/fr/statistiques/5055909#consulter
@@ -24,7 +24,7 @@ id | Nom | Actualisation | Périodicité | Lien
 ## Open Data Paris
 id | Nom | Actualisation | Périodicité | Lien
 ---|-----|---------------|-------------|-----
-6 | Stations et gares de métro, RER et Tramway de la région Ile de France | API | Inconnu | https://www.data.gouv.fr/fr/datasets/stations-et-gares-de-metro-rer-et-tramway-de-la-region-ile-de-france/
+6 | Stations et gares de métro, RER et Tramway de la région Ile de France | FIXE | Inconnu | https://www.data.gouv.fr/fr/datasets/stations-et-gares-de-metro-rer-et-tramway-de-la-region-ile-de-france/
 7 | Accessibilité des arrêts de bus RATP | API | Continue | https://data.ratp.fr/explore/dataset/accessibilite-des-arrets-de-bus-ratp/
 8 | Validations sur le réseau ferré (2eme semestre 2019) | Fixe | Semestrielle | https://data.iledefrance-mobilites.fr/explore/dataset/validations-sur-le-reseau-ferre-profils-horaires-par-jour-type-1er-sem/
 9 | Vélib: Disponibilité temps réel | API | Continue | https://opendata.paris.fr/explore/dataset/velib-disponibilite-en-temps-reel/table/?disjunctive.name&disjunctive.is_installed&disjunctive.is_renting&disjunctive.is_returning&disjunctive.nom_arrondissement_communes
