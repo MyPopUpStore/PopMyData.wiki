@@ -4,13 +4,13 @@ Présentation des API utilisées pour externaliser les calculs géographiques (c
 
 Nom | Lien de l'API | Clé 
 ----|---------------|----
-API Adresse | https://geo.api.gouv.fr/adresse | Ouvert
+API Adresse | https://geo.api.gouv.fr/adresse | Ouverte
 
 #### *PYRIS* : recherche de l'IRIS via les coordonnées géographiques
 
 Nom | Lien de l'API | Clé 
 ----|---------------|----
-PYRIS | https://pyris.datajazz.io | Ouvert
+PYRIS | https://pyris.datajazz.io | Ouverte
 
 #### *PAPPERS* : Recherche des coordonnées d'une société
 
