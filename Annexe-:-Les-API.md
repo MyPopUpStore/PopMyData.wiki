@@ -1,6 +1,6 @@
 Présentation des API utilisées pour externaliser les calculs géographiques (coordonnées géographiques et recherche de l'IRIS), ainsi que les API utilisées pour faire des recherches dans l'Open Data et qui nécessitent une clé d'accès.  
 
-### *GEO ADRESSE* : Recherche des coordonnées géographiques via une adresse
+#### *GEO ADRESSE* : Recherche des coordonnées géographiques via une adresse
 
 Nom | Lien de l'API 
 ----|--------------
