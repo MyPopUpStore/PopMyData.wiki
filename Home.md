@@ -1,6 +1,6 @@
 _**Bienvenue sur la documentation de Locannuaire !**_
 
-Locannuaire est une application web développée dans le cadre du projet PopMyData mis en place pour obtenir des informations de protection d'un local commercial, au travers de la création d'un indice d'attractivité, d'une cartographie présentant les zones d'intérêt ainsi que d'une recherche des coordonnées d'un propriétaire d'un local commercial.
+Locannuaire est une application web développée dans le cadre du **projet PopMyData** mis en place pour obtenir des informations de protection d'un local commercial, au travers de la création d'un indice d'attractivité, d'une cartographie présentant les zones d'intérêt ainsi que d'une recherche des coordonnées d'un propriétaire d'un local commercial.
 
 Dans ce wiki, vous avez accès à plusieurs rubriques :
 
