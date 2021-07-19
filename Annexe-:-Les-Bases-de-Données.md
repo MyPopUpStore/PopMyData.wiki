@@ -17,7 +17,7 @@ id | Nom | Actualisation | Périodicité | Lien
 ---|-----|---------------|-------------|-----
 1 | Base de données des commerces ouverts (Banco)| KNIME | Quotidienne | https://www.data.gouv.fr/fr/datasets/base-nationale-des-commerces-ouverte/
 2 | Base permanente des équipements (BPE) | KNIME | Annuelle | https://www.insee.fr/fr/statistiques/3568650?sommaire=3568656&q=bae+permanente+des+equipements#consulter-sommaire
-3 | Base nationale des lieux de stationnement | Fixe | Annuelle | https://transport.data.gouv.fr/datasets/base-nationale-des-lieux-de-stationnement
+3 | Base nationale des lieux de stationnement | API | Annuelle | https://transport.data.gouv.fr/datasets/base-nationale-des-lieux-de-stationnement
 4 | Activité des résidents en 2017 | Fixe | Inconnue | https://www.insee.fr/fr/statistiques/4799323#consulter
 5 | Revenus, pauvreté et niveau de vie en 2018 | Fixe | Inconnue | https://www.insee.fr/fr/statistiques/5055909#consulter
 
